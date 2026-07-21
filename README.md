@@ -59,8 +59,3 @@ Berikut adalah langkah-langkah untuk menjalankan aplikasi iAset di komputer loka
 ## Kredensial Login
 Untuk masuk ke dalam sistem, silakan gunakan akun yang terdapat pada tabel `user` di database `iaset` (melalui phpMyAdmin), atau tanyakan kepada administrator untuk kredensial default.
 
-## Pengembang
-- [Dwikyade](https://github.com/Dwikyade)
-
-## Lisensi
-Seluruh hak cipta dilindungi oleh pemilik repository.
